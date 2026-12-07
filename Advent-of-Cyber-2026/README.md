@@ -12,7 +12,7 @@ A record of my practical cybersecurity training, organized by daily exercise. Ea
 
 | Rooms completed | Event progress | Reports published |
 | :---: | :---: | :---: |
-| **06 / 24** | **25%** | **04 / 24** |
+| **06 / 24** | **25%** | **05 / 24** |
 
 | Progress bar | Status |
 | --- | ---: |
@@ -26,7 +26,7 @@ A record of my practical cybersecurity training, organized by daily exercise. Ea
 | 02 | [Key Under the Mat](https://tryhackme.com/room/passwordsecurity-aoc2026-vo0cxhha12) | Password security | Reported | [Read report](./Day-02-Password-Security/readme.md) |
 | 03 | [Gone Phishing](https://tryhackme.com/room/phishing-aoc2026-o2380uhfet) | Phishing | Reported | [Read report](./Day-03-Phishing-Analysis/readme.md) |
 | 04 | [/home Alone](https://tryhackme.com/room/linuxcli-aoc2026-h0bct7wopg) | Linux command line | Reported | [Read report](./Day-04-Linux-Command-Line/readme.md) |
-| 05 | [Open House](https://tryhackme.com/room/osint-aoc2026-ux3m6ejgdy) | Open-source intelligence | Reported | — |
+| 05 | [Open House](https://tryhackme.com/room/osint-aoc2026-ux3m6ejgdy) | Open-source intelligence | Reported | [Read report](./Day-05-OSINT/readme.md) |
 | 06 | [hLLM Alone](https://tryhackme.com/room/llmfundamentals-aoc2026-2plxn2049t) | LLM fundamentals | Reported | — |
 
 <!-- progress:end -->
