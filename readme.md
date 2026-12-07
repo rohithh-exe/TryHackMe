@@ -1,67 +1,165 @@
-# 🛡️ TryHackMe — Cybersecurity Learning Journey
+<h1 align="center">TryHackMe</h1>
 
-![Platform](https://img.shields.io/badge/Platform-TryHackMe-212C42?style=for-the-badge&logo=tryhackme)
-![Focus](https://img.shields.io/badge/Focus-Cybersecurity-red?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Actively%20Learning-brightgreen?style=for-the-badge)
+<p align="center">
+Cybersecurity Training & Technical Documentation
+</p>
 
-## About This Repository
-
-This repository documents my hands-on cybersecurity learning journey through TryHackMe, covering technical concepts, practical exercises, security investigations, and real-world defensive applications.
-
-As a Computer Science and Engineering student passionate about cybersecurity, I aim to develop practical security skills alongside a strong understanding of fundamental concepts.
-
-## Learning Objectives
-
-- Strengthen cybersecurity fundamentals.
-- Develop offensive and defensive security skills.
-- Improve technical investigation and analytical thinking.
-- Gain practical experience with security tools.
-- Understand real-world threats and mitigation techniques.
-- Maintain consistent technical documentation.
-
-## Learning Journey
-
-| Programme | Status | Documentation |
-|---|---|---|
-| Advent of Cyber 2026 | In Progress | [Explore](./Advent-of-Cyber-2026/) |
-
-## Areas of Interest
-
-- Network Security
-- Ethical Hacking
-- Digital Forensics
-- Security Operations
-- Incident Response
-- Linux and Windows Security
-- Security Automation
-
-## Tools & Technologies
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-## Documentation Approach
-
-Each learning report focuses on:
-
-- Technical concepts and learning objectives.
-- Tools and technologies explored.
-- Practical experience.
-- Real-world security applications.
-- Defensive strategies and key takeaways.
-
-## Ethical Disclaimer
-
-All security exercises are conducted within authorized learning environments. This repository contains educational notes and personal learning reflections. Challenge flags, restricted answers, and unauthorized walkthroughs are intentionally excluded.
-
-## Learning Platform
-
-[TryHackMe](https://tryhackme.com/)
+<p align="center">
+  <a href="https://tryhackme.com/p/rohithmummoorthy">TryHackMe Profile</a> •
+  <a href="https://github.com/rohithh-exe">GitHub Profile</a>
+</p>
 
 ---
 
-**Learn consistently. Think critically. Practice ethically.**
+## Overview
+
+A structured repository documenting my practical cybersecurity training through TryHackMe.
+
+This repository contains technical learning reports, guided security investigations, command references, analytical workflows and defensive security concepts. The objective is to develop practical cybersecurity expertise while maintaining a detailed and accessible technical knowledge base.
+
+As a Computer Science and Engineering undergraduate, my focus extends beyond completing security challenges to understanding the underlying technologies, attack mechanisms, investigation methodologies and defensive strategies.
+
+## Training Index
+
+| Programme | Description | Documentation |
+|---|---|---|
+| Advent of Cyber 2026 | Daily cybersecurity exercises covering multiple security domains | [Explore Programme →](./Advent-of-Cyber-2026/README.md) |
+
+The repository will expand as additional TryHackMe rooms, learning paths and practical training programmes are completed.
+
+## Security Domains
+
+```mermaid
+flowchart TD
+    A[Cybersecurity]
+    A --> B[Defensive Security]
+    A --> C[Offensive Security]
+    A --> D[Security Engineering]
+
+    B --> B1[Threat Detection]
+    B --> B2[Digital Forensics]
+    B --> B3[Incident Response]
+
+    C --> C1[Reconnaissance]
+    C --> C2[Web Security]
+    C --> C3[Ethical Hacking]
+
+    D --> D1[System Security]
+    D --> D2[Network Security]
+    D --> D3[Security Automation]
+```
+
+These domains represent the broader scope of my cybersecurity learning and continued technical development.
+
+## Technical Knowledge
+
+| Security Domain | Areas of Study |
+|---|---|
+| System Security | Linux, Windows, filesystem analysis and service investigation |
+| Identity and Access Management | Authentication, account security and privilege management |
+| Network Security | Network fundamentals, protocol analysis and packet inspection |
+| Social Engineering | Phishing detection, impersonation and email analysis |
+| Open-Source Intelligence | Metadata analysis, digital footprints and information exposure |
+| Digital Forensics | Artifact examination and evidence analysis fundamentals |
+| Web Security | Application security fundamentals and vulnerability awareness |
+| AI Security | Large language models, AI-assisted investigations and application security |
+| Security Automation | Python scripting and automated technical workflows |
+
+## Tools & Technologies
+
+### Operating Environments
+
+![Linux](https://img.shields.io/badge/Linux-24292e?style=flat-square&logo=linux&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-24292e?style=flat-square&logo=ubuntu&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-24292e?style=flat-square)
+
+### Security and Investigation
+
+![Wireshark](https://img.shields.io/badge/Wireshark-24292e?style=flat-square&logo=wireshark&logoColor=white)
+![ExifTool](https://img.shields.io/badge/ExifTool-24292e?style=flat-square)
+![Event Viewer](https://img.shields.io/badge/Windows_Event_Viewer-24292e?style=flat-square)
+![Linux CLI](https://img.shields.io/badge/Linux_CLI-24292e?style=flat-square&logo=gnubash&logoColor=white)
+
+### Programming and Automation
+
+![Python](https://img.shields.io/badge/Python-24292e?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-24292e?style=flat-square&logo=gnubash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-24292e?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-24292e?style=flat-square&logo=githubactions&logoColor=white)
+
+The toolkit represents technologies explored through practical training, existing programming knowledge and ongoing technical study.
+
+---
+
+## Investigation Methodology
+
+```mermaid
+flowchart LR
+    A[Technical Study] --> B[Practical Investigation]
+    B --> C[Evidence Analysis]
+    C --> D[Security Assessment]
+    D --> E[Documentation]
+    E --> F[Further Learning]
+```
+
+| Phase | Objective |
+|---|---|
+| Technical Study | Understand fundamental concepts and technologies |
+| Practical Investigation | Apply knowledge within authorized environments |
+| Evidence Analysis | Examine available information and observations |
+| Security Assessment | Evaluate potential risks and defensive measures |
+| Documentation | Record technical findings and learning outcomes |
+| Further Learning | Identify opportunities for deeper investigation |
+
+## Documentation Standards
+
+Each learning report is structured according to the technical complexity of the exercise.
+
+Reports may contain:
+
+- Exercise overview and learning objectives.
+- Task-by-task technical explanations.
+- Practical investigation methodology.
+- Command syntax and tool references.
+- Technical architecture diagrams.
+- Sanitized screenshots and practical evidence, where available.
+- Security observations and potential risks.
+- Detection and mitigation techniques.
+- Personal reflections and learning outcomes.
+- Supplementary research and authoritative references.
+
+Guided training, supplementary technical research and independent practical work are distinguished throughout the documentation.
+
+---
+
+## Learning Principles
+
+- Prioritize technical understanding over challenge completion counts.
+- Practise exclusively within authorized environments.
+- Validate findings before drawing security conclusions.
+- Distinguish theoretical knowledge from practical experience.
+- Maintain accurate and reproducible technical documentation.
+- Apply acquired knowledge through independent experimentation.
+
+## Responsible Security Practice
+
+All practical activities documented in this repository are conducted within authorized cybersecurity training environments.
+
+Challenge flags, restricted walkthroughs, credentials and sensitive lab information are intentionally excluded.
+
+The documentation is intended for educational purposes, technical reference and professional development. AI-assisted documentation is used to organize learning material and support technical research.
+
+## Maintainer
+
+**Rohith Mummoorthy**
+
+Computer Science and Engineering  
+KGISL Institute of Technology | Class of 2029
+
+Primary interests: Cybersecurity, Artificial Intelligence and Security Automation.
+
+[GitHub](https://github.com/rohithh-exe) · [TryHackMe](https://tryhackme.com/p/rohithmummoorthy)
+
+---
+
+<sub>Technical Learning Repository · Cybersecurity · Practical Investigation</sub>
