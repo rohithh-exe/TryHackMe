@@ -21,16 +21,16 @@ The objective is to develop a foundation in system inspection, filesystem naviga
 | No. | Room | Status | Documentation |
 |---|---|---|---|
 | 01 | Operating Systems: Introduction | Practical Completed | [Read Report](./01-Operating-Systems-Introduction/) |
-| 02 | Windows Basics | Next — Available | — |
-| 03 | Linux CLI Basics | Pending — Access not verified | — |
-| 04 | Windows CLI Basics | Pending — Access not verified | — |
-| 05 | Operating System Security | Pending — Access not verified | — |
+| 02 | Windows Basics | Practical Completed | [Read Report](./02-Windows-Basics/) |
+| 03 | Linux CLI Basics | Paid | — |
+| 04 | Windows CLI Basics | Paid | — |
+| 05 | Operating System Security | Paid | — |
 
 ## Module Progress
 
 **Status:** In Progress
 
-The introductory practical investigation has been documented. The next room is accessible. Remaining rooms will be completed according to availability; premium-restricted rooms will be marked separately if encountered.
+The first two practical investigations have been documented. Linux CLI Basics is the next listed room; access has not yet been confirmed. Remaining rooms will be completed according to availability, with premium-restricted rooms marked separately if encountered.
 
 ## Documentation
 
