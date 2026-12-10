@@ -19,18 +19,24 @@ This module introduces how software represents and processes data, followed by i
 | No. | Room | Status | Documentation |
 |---|---|---|---|
 | 01 | Data Representation | Practical work documented | [Read Report](./01-Data-Representation/) |
-| 02 | Data Encoding | Next — Available | — |
-| 03 | Python: Simple Demo | Pending — Access unconfirmed | — |
-| 04 | JavaScript: Simple Demo | Pending — Access unconfirmed | — |
-| 05 | Database SQL Basics | Pending — Access unconfirmed | — |
+| 02 | Data Encoding | Practical tasks completed | [Read Report](./02-Data-Encoding/) |
+| 03 | Python: Simple Demo | Premium Required | — |
+| 04 | JavaScript: Simple Demo | Premium Required | — |
+| 05 | Database SQL Basics | Premium Required | — |
 
 ## Module Progress
 
-- Rooms with documented practical work: 1/5.
-- Module status: In Progress.
-- Final completion of the first room is not verified by the supplied screenshots.
+| Metric | Progress |
+|---|---|
+| Rooms with documented practical work | 2/5 |
+| Accessible rooms covered | 2/2 |
+| Premium-required rooms | 3/5 |
+| Documentation coverage | 40% |
+| Module status | Partially Completed — Premium Required |
 
-`▰▱▱▱▱` — Documentation coverage (20%).
+`▰▰▱▱▱` 40% (documentation coverage)
+
+Both accessible rooms have practical documentation. Data Representation's final completion was not shown in the supplied evidence; Data Encoding shows tasks 1–3 complete (88%) before the final acknowledgement. The remaining three rooms require premium access and will be revisited when available.
 
 ## Technical Domains
 
@@ -43,7 +49,7 @@ This module introduces how software represents and processes data, followed by i
 
 ## Documentation Approach
 
-Reports include technical notes, meaningful lab screenshots, worked examples, and commands with outputs where applicable. Supplementary examples are distinguished from actual lab activity. Premium-restricted rooms will be marked when access is confirmed.
+Reports include technical notes, meaningful lab screenshots, worked examples, and commands with outputs where applicable. Supplementary examples are distinguished from actual lab activity. Premium-restricted rooms are marked in the index; they are not counted as completed.
 
 ## References
 
