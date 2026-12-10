@@ -1,82 +1,76 @@
 # Module 07 — Attacks and Defenses
 
-> TryHackMe · Pre Security learning path · Core cybersecurity principles
+> TryHackMe · Pre Security · Information security foundations
 
 [← How The Web Works](../06-How-The-Web-Works/readme.md) · [Pre Security](../readme.md)
 
 ## Overview
 
-This module marks my transition from understanding how computer systems and networks work to understanding how they can be protected. In the earlier modules, I studied hardware, operating systems, software, networking and web communication. I am now connecting those concepts to the security of information and digital services.
+In this module, I moved from computer, networking and web fundamentals into the principles that define cybersecurity. I studied how to identify the impact of a security incident and how cryptography helps protect information during communication.
 
-My focus is on understanding the consequences of security incidents, the purpose of defensive controls and the principles behind protecting information. I am documenting the rooms I can access and separating completed practical exercises from topics I have not yet practised.
+I completed the two rooms available to me on the free tier. The other two rooms require premium access, so I have not marked them as completed.
 
-## Room index
+## Module progress
 
-| No. | Room / learning area | Main focus | Progress | Report |
+| No. | Room | Focus | Status | Documentation |
 | --- | --- | --- | --- | --- |
-| 01 | The CIA Triad | Information security principles and incident classification | Practical completed (9/9) | [Read report](01-The-CIA-Triad/readme.md) |
-| 02 | Cryptography | Cryptographic foundations | Accessible; next to study | — |
-| — | Remaining rooms | Further attacks and defenses topics | Deferred — premium access required | — |
+| 01 | The CIA Triad | Confidentiality, integrity and availability | Completed | [Report](01-The-CIA-Triad/readme.md) |
+| 02 | Cryptography Concepts | Encryption, key distribution and HTTPS | Completed | [Report](02-Cryptography-Concepts/readme.md) |
+| 03 | Become a Hacker | Offensive security concepts | Deferred — premium | — |
+| 04 | Become a Defender | Defensive security concepts | Deferred — premium | — |
 
-**Documentation progress:** 1 room report available. I currently have access to two rooms in this module. The final CIA Triad room acknowledgement is not recorded in my screenshots, but the practical completion is confirmed. I will update the module after completing Cryptography.
+**Accessible rooms:** 2/2 completed.  
+**Full module:** 2/4 rooms completed, based on the room sequence and my access.
 
-## Learning map
+## Knowledge map
 
 ```mermaid
 flowchart TD
-    A[Computer, network and web fundamentals] --> B[Information security]
-    B --> C[CIA Triad]
-    C --> D[Confidentiality]
-    C --> E[Integrity]
-    C --> F[Availability]
-    D --> G[Cryptography and access control]
-    E --> H[Integrity verification and authorized changes]
-    F --> I[Resilience and recovery]
-    G --> J[Security controls and incident assessment]
-    H --> J
-    I --> J
+    A[Cybersecurity foundations] --> B[CIA Triad]
+    B --> C[Confidentiality]
+    B --> D[Integrity]
+    B --> E[Availability]
+    C --> F[Cryptography]
+    D --> F
+    F --> G[Symmetric encryption]
+    F --> H[Public-key cryptography]
+    G --> I[Protected HTTPS communication]
+    H --> I
+    E --> J[Resilience and recovery]
 ```
 
-This is my conceptual learning map rather than a list of completed labs.
+## Practical work
 
-## Technical knowledge map
-
-| Concept | What I am learning | Relevance to cybersecurity |
+| Exercise | Result | Evidence |
 | --- | --- | --- |
-| Confidentiality | Restricting information access | Preventing unauthorized disclosure |
-| Integrity | Maintaining accurate, trustworthy information | Detecting tampering and unauthorized changes |
-| Availability | Maintaining access to services and data | Understanding outages and resilience |
-| Incident classification | Identifying affected security properties | Assessing impact before selecting a response |
-| Cryptography | Protecting information using cryptographic mechanisms | Understanding privacy, integrity and authentication |
+| CIA incident classification | 9/9 incidents classified correctly | [CIA Triad report](01-The-CIA-Triad/readme.md) |
+| Secret Message Rescue | Mission completed (100% lab progress) | [Cryptography report](02-Cryptography-Concepts/readme.md) |
+| Caesar cipher transformations | Encryption and decryption questions validated | Cryptography report |
+| Premium rooms | Not attempted | — |
 
-## Practical experience so far
+## Technical understanding
 
-In The CIA Triad room, I used an interactive browser-based exercise to classify nine security incidents according to their primary impact. The exercise confirmed that all nine were classified correctly, with three incidents in each category.
-
-| Activity | Result |
+| Topic | What I learned |
 | --- | --- |
-| Identify confidentiality-related incidents | 3/3 |
-| Identify integrity-related incidents | 3/3 |
-| Identify availability-related incidents | 3/3 |
-| Overall practical classification | 9/9 |
-| Cryptography practical | Not yet attempted |
+| CIA Triad | Evaluate information exposure, unauthorized changes and service outages. |
+| Encryption | Transform plaintext into protected ciphertext using a key. |
+| Symmetric cryptography | Efficient data encryption using a shared secret. |
+| Public-key cryptography | Use public and private keys for operations such as authenticated key establishment. |
+| HTTPS | Combine TLS authentication, key establishment and symmetric traffic protection. |
+| Certificates | Bind public keys to identities through trusted validation. |
 
-The detailed room report contains my approach, explanations, diagrams and selected evidence from the exercise. I have not performed live attack simulation or configured the supplementary security controls described in my notes.
+## Reflection
 
-## Security perspective
+The CIA Triad gave me a way to think about what security protects. Cryptography helped me understand how some of those security goals are achieved in practice. I now have a basic foundation for further study of offensive security, defensive monitoring and secure communications.
 
-I learned that the three pillars are complementary rather than interchangeable. A service can be available while leaking information, or private while returning inaccurate data. Understanding these differences helps me evaluate the security of systems more systematically.
+My reports document guided learning and practical exercises; they do not claim that I performed live attacks or deployed cryptographic systems.
 
-For the next room, I want to connect this model to cryptography. Encryption can support confidentiality, while mechanisms such as authenticated encryption, message authentication codes and digital signatures can help protect integrity or authenticity. Availability also requires separate operational controls. These are connections for further study, not claims of completed cryptography practice.
+## Module status
 
-## Access limitations
+I have finished the accessible rooms in this module. My completion records are based on my learning progress; the lab screenshots confirm the practical results, not every final room acknowledgement.
 
-I am currently following the Pre Security path using the rooms available to me without a premium subscription. The CIA Triad and Cryptography are accessible, but the remaining rooms in this module require access I do not currently have. I will leave those rooms marked as deferred rather than treating them as completed. I can revisit them when access becomes available.
+The premium rooms remain pending and can be revisited if I gain access later.
 
-## Documentation approach
+---
 
-Each accessible room has its own report with technical notes, practical observations, relevant diagrams and selected screenshots. I keep challenge flags out of public documentation and distinguish hands-on work from additional theory.
-
-## Next step
-
-Continue with Cryptography, document the concepts and practical work, and update this module index before moving to the next accessible module.
+[← Pre Security overview](../readme.md)
